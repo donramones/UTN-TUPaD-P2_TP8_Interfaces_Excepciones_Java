@@ -1,0 +1,4 @@
+Titulo: Archivo Testing
+Esta es la primer linea leida.
+Esta es la segunda linea leida.
+(Fin del archivo)
