@@ -7,6 +7,12 @@
  *
  * @author rivar
  */
-public class Cliente {
+public class Cliente implements Notificable{
+
+    @Override
+    public void notificarCambioEstado(String nuevoEstado){
+        System.out.println("El pedido tiene el nuevo estado de "+ nuevoEstado);
+    }
+            
     
 }

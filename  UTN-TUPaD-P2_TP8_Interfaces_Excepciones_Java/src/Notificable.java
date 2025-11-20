@@ -8,5 +8,6 @@
  * @author rivar
  */
 public interface Notificable {
+    public abstract void notificarCambioEstado(String nuevoEstado);
     
 }

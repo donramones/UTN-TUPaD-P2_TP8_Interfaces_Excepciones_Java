@@ -8,5 +8,8 @@
  * @author rivar
  */
 public enum Estado {
+    PROCESANDO,
+    EN_PREPARACION,
+    FINALIZADO;
     
 }

@@ -8,5 +8,6 @@
  * @author rivar
  */
 public interface Pago {
+    public abstract void procesarPago(double monto);
     
 }

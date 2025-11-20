@@ -8,5 +8,6 @@
  * @author rivar
  */
 public interface Pagable {
+    public abstract double calcularTotal();
     
 }
